@@ -10,16 +10,16 @@ require (
 	webtyp.com/device v0.1.0
 	webtyp.com/fetch v0.1.30
 	webtyp.com/files v0.0.4
-	webtyp.com/fmt v1.0.2
+	webtyp.com/fmt v1.0.4
 	webtyp.com/js v0.1.3
 	webtyp.com/json v0.5.40
 	webtyp.com/lfm v0.1.3
 	webtyp.com/llm v0.2.3
-	webtyp.com/model v0.2.23
+	webtyp.com/model v0.2.26
 	webtyp.com/nn v0.5.0
 	webtyp.com/opfs v0.1.3
 	webtyp.com/qwen v0.4.7
-	webtyp.com/time v0.6.4
+	webtyp.com/time v0.6.7
 	webtyp.com/weights v0.4.0
 )
 
@@ -28,15 +28,17 @@ require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.15 // indirect
+	webtyp.com/crud v0.0.21 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/events v0.1.8 // indirect
+	webtyp.com/events v0.1.15 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/mcp v0.3.28 // indirect
+	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.13 // indirect
-	webtyp.com/router v0.5.0 // indirect
-	webtyp.com/storage v0.2.3 // indirect
+	webtyp.com/router v0.5.11 // indirect
+	webtyp.com/securityevent v0.0.2 // indirect
+	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
 	webtyp.com/vector v0.1.1 // indirect
