@@ -14,7 +14,7 @@ require (
 	webtyp.com/js v0.1.3
 	webtyp.com/json v0.5.40
 	webtyp.com/lfm v0.1.3
-	webtyp.com/llm v0.2.3
+	webtyp.com/llm v0.2.6
 	webtyp.com/model v0.2.26
 	webtyp.com/nn v0.5.0
 	webtyp.com/opfs v0.1.3
