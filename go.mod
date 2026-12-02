@@ -24,7 +24,7 @@ require (
 )
 
 require (
-	webtyp.com/agentcontext v0.3.3 // indirect
+	webtyp.com/agentcontext v0.3.6 // indirect
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect

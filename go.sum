@@ -1,7 +1,7 @@
 webtyp.com/agent v1.1.15 h1:qEjACISuzmH+Qu6/nrVkwcW+LsfTO8LI4GpAm6+/keU=
 webtyp.com/agent v1.1.15/go.mod h1:1bg3vvQQE/Ep6bbUUa16wDBVrsKDUu6TgxvToxUnl9o=
-webtyp.com/agentcontext v0.3.3 h1:soxqCuiPxxI/8rXAlhJkzrLlwkjjoIa46iwG4ZTcDHg=
-webtyp.com/agentcontext v0.3.3/go.mod h1:/M3kyg09aKj42clppoGz2BawySPp2GqHF69u2x0Oq4c=
+webtyp.com/agentcontext v0.3.6 h1:2IVtvZ5eR+HrVrBU382xtKFvzyMQaRN3gBu1/p1W8/A=
+webtyp.com/agentcontext v0.3.6/go.mod h1:I2VS3RHSe4WCEZrG3fcwRrUWLrLgXv3Gyz6zW0dWaF0=
 webtyp.com/artifacts v0.1.1 h1:vL/fqvjjK1J36bam5HcU0xRId9YKbFRx7qWC+tNYcYs=
 webtyp.com/artifacts v0.1.1/go.mod h1:cV10z50sVNVz4M4qG6oxmS5uvtDeo9XLtH65fy7zErk=
 webtyp.com/await v0.1.2 h1:0rZLLCvu+y/8CJU0YH2ZGi/OLygZwZTBJIrGi0+Z0Fg=
