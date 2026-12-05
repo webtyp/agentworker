@@ -19,7 +19,7 @@ require (
 	webtyp.com/nn v0.5.0
 	webtyp.com/opfs v0.1.3
 	webtyp.com/qwen v0.4.7
-	webtyp.com/time v0.6.7
+	webtyp.com/time v0.6.8
 	webtyp.com/weights v0.4.0
 )
 
