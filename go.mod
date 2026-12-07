@@ -28,18 +28,11 @@ require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.27 // indirect
-	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
-	webtyp.com/filetype v0.1.3 // indirect
-	webtyp.com/mcp v0.3.37 // indirect
-	webtyp.com/msgtype v0.1.2 // indirect
+	webtyp.com/mcp v0.3.45 // indirect
 	webtyp.com/pwa v0.2.13 // indirect
-	webtyp.com/router v0.5.16 // indirect
-	webtyp.com/securityevent v0.0.2 // indirect
-	webtyp.com/storage v0.2.9 // indirect
+	webtyp.com/router v0.5.17 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
 	webtyp.com/vector v0.1.1 // indirect
