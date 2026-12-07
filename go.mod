@@ -37,7 +37,7 @@ require (
 	webtyp.com/mcp v0.3.37 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.13 // indirect
-	webtyp.com/router v0.5.11 // indirect
+	webtyp.com/router v0.5.16 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.9 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
