@@ -32,7 +32,7 @@ require (
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/mcp v0.3.45 // indirect
 	webtyp.com/pwa v0.2.13 // indirect
-	webtyp.com/router v0.5.20 // indirect
+	webtyp.com/router v0.5.22 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
 	webtyp.com/vector v0.1.1 // indirect
