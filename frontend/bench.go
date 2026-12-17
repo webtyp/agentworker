@@ -1,12 +1,10 @@
-//go:build wasm
-
-package agentworker
+package frontend
 
 import (
 	"webtyp.com/nn"
 )
 
-// benchKernel returns one run of the benchmark kernel (see BenchBudgetMs). The matrix is
+// benchKernel returns one run of the benchmark kernel (see agentworker.BenchBudgetMs). The matrix is
 // allocated and filled once, deterministically.
 func benchKernel() func() {
 	const rows, cols = 3584, 1024

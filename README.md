@@ -23,7 +23,7 @@ import (
 )
 
 func main() {
-	agentworker.Serve(agentworker.Setup{
+	frontend.Serve(agentworker.Setup{ // webtyp.com/agentworker/frontend
 		Dir:     "cote", // this module's OPFS directory
 		Decider: agentworker.DeciderSpec{Weights: "decider-0.8b", Merges: "decider-0.8b-merges", Decoder: qwen.Qwen35_08B, Temperature: 1.03},
 		Writer:  &agentworker.WriterSpec{Weights: "writer-lfm-350m", Merges: "writer-lfm-350m-merges", Decoder: lfm.LFM25_350M},
@@ -39,7 +39,7 @@ func main() {
 
 ```go
 // From the wake-up click's goroutine: Start blocks on browser promises.
-c, err := agentworker.Start(agentworker.Scripts{Plain: "/cote.worker.js", SIMD: "/cote.simd.worker.js"},
+c, err := frontend.Start(agentworker.Scripts{ // webtyp.com/agentworker/frontendPlain: "/cote.worker.js", SIMD: "/cote.simd.worker.js"},
 	func(e agentworker.Event) {
 		switch e.Kind {
 		case agentworker.EventProgress: // e.Artifact, e.Done of e.Total bytes

@@ -5,10 +5,11 @@ package tests
 import (
 	"testing"
 	"webtyp.com/agentworker"
+	"webtyp.com/agentworker/frontend"
 )
 
 func TestStart_PlainScriptRequired(t *testing.T) {
-	_, err := agentworker.Start(agentworker.Scripts{}, func(e agentworker.Event) {})
+	_, err := frontend.Start(agentworker.Scripts{}, func(e agentworker.Event) {})
 	if err == nil {
 		t.Fatal("expected error when Scripts.Plain is empty")
 	}
