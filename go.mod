@@ -7,7 +7,7 @@ require (
 	webtyp.com/artifacts v0.1.20
 	webtyp.com/context v0.0.23
 	webtyp.com/decoder v0.6.0
-	webtyp.com/device v0.1.5
+	webtyp.com/device v0.1.6
 	webtyp.com/fetch v0.1.34
 	webtyp.com/files v0.0.4
 	webtyp.com/fmt v1.0.5
