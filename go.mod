@@ -3,7 +3,7 @@ module webtyp.com/agentworker
 go 1.27.4
 
 require (
-	webtyp.com/agent v1.1.27
+	webtyp.com/agent v1.1.51
 	webtyp.com/artifacts v0.1.20
 	webtyp.com/context v0.0.23
 	webtyp.com/decoder v0.6.0
@@ -14,26 +14,26 @@ require (
 	webtyp.com/js v0.1.14
 	webtyp.com/json v0.5.40
 	webtyp.com/lfm v0.1.3
-	webtyp.com/llm v0.2.6
-	webtyp.com/model v0.2.36
+	webtyp.com/llm v0.2.7
+	webtyp.com/model v0.2.38
 	webtyp.com/nn v0.5.0
 	webtyp.com/opfs v0.1.3
 	webtyp.com/qwen v0.4.7
-	webtyp.com/time v0.6.8
+	webtyp.com/time v0.6.9
 	webtyp.com/weights v0.4.0
 )
 
 require (
-	webtyp.com/agentcontext v0.3.6 // indirect
+	webtyp.com/agentcontext v0.3.9 // indirect
 	webtyp.com/await v0.1.3 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
-	webtyp.com/mcp v0.3.45 // indirect
+	webtyp.com/mcp v0.3.59 // indirect
 	webtyp.com/pwa v0.2.72 // indirect
-	webtyp.com/router v0.5.23 // indirect
+	webtyp.com/router v0.5.30 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
-	webtyp.com/unixid v0.3.6 // indirect
+	webtyp.com/unixid v0.3.8 // indirect
 	webtyp.com/vector v0.1.1 // indirect
 )
