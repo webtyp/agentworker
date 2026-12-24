@@ -10,7 +10,7 @@ require (
 	webtyp.com/device v0.1.7
 	webtyp.com/fetch v0.1.36
 	webtyp.com/files v0.0.4
-	webtyp.com/fmt v1.0.5
+	webtyp.com/fmt v1.0.6
 	webtyp.com/js v0.1.15
 	webtyp.com/json v0.5.40
 	webtyp.com/lfm v0.1.3
@@ -31,7 +31,7 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/mcp v0.3.60 // indirect
-	webtyp.com/pwa v0.2.76 // indirect
+	webtyp.com/pwa v0.2.77 // indirect
 	webtyp.com/router v0.5.31 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.9 // indirect
