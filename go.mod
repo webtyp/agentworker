@@ -3,7 +3,7 @@ module webtyp.com/agentworker
 go 1.27.4
 
 require (
-	webtyp.com/agent v1.1.52
+	webtyp.com/agent v1.1.53
 	webtyp.com/artifacts v0.1.20
 	webtyp.com/context v0.0.23
 	webtyp.com/decoder v0.6.0
@@ -30,7 +30,7 @@ require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
-	webtyp.com/mcp v0.3.61 // indirect
+	webtyp.com/mcp v0.3.62 // indirect
 	webtyp.com/pwa v0.2.77 // indirect
 	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
