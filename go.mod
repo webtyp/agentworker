@@ -15,7 +15,7 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/lfm v0.1.3
 	webtyp.com/llm v0.2.7
-	webtyp.com/model v0.2.38
+	webtyp.com/model v0.3.0
 	webtyp.com/nn v0.5.0
 	webtyp.com/opfs v0.1.3
 	webtyp.com/qwen v0.4.7
@@ -30,9 +30,9 @@ require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
-	webtyp.com/mcp v0.3.60 // indirect
+	webtyp.com/mcp v0.3.61 // indirect
 	webtyp.com/pwa v0.2.77 // indirect
-	webtyp.com/router v0.5.31 // indirect
+	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.9 // indirect
 	webtyp.com/vector v0.1.1 // indirect
