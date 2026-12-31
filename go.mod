@@ -7,7 +7,7 @@ require (
 	webtyp.com/artifacts v0.1.20
 	webtyp.com/context v0.0.23
 	webtyp.com/decoder v0.6.0
-	webtyp.com/device v0.1.7
+	webtyp.com/device v0.1.8
 	webtyp.com/fetch v0.1.36
 	webtyp.com/files v0.0.4
 	webtyp.com/fmt v1.0.6
@@ -25,15 +25,20 @@ require (
 
 require (
 	webtyp.com/agentcontext v0.3.10 // indirect
-	webtyp.com/await v0.1.3 // indirect
+	webtyp.com/await v0.1.4 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
+	webtyp.com/components v0.8.111 // indirect
+	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
+	webtyp.com/html v0.0.42 // indirect
+	webtyp.com/lang v0.1.30 // indirect
 	webtyp.com/mcp v0.3.62 // indirect
-	webtyp.com/pwa v0.2.77 // indirect
+	webtyp.com/pwa v0.3.1 // indirect
 	webtyp.com/router v0.5.32 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/unixid v0.3.9 // indirect
 	webtyp.com/vector v0.1.1 // indirect
+	webtyp.com/widget v0.6.61 // indirect
 )
