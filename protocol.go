@@ -71,7 +71,7 @@ func DecodeRequest(data []byte) (Request, error) {
 		return Request{}, fmt.Errf(errBadMessage, err)
 	}
 	if r.Kind < RequestStart || r.Kind > RequestDecline {
-		return Request{}, fmt.Errf(errBadMessage, fmt.Sprintf("request kind %d", r.Kind))
+		return Request{}, fmt.Errf(errBadMessage, fmt.Sprintf("request kind %d", uint8(r.Kind)))
 	}
 	return r, nil
 }
@@ -90,7 +90,7 @@ func DecodeEvent(data []byte) (Event, error) {
 		return Event{}, fmt.Errf(errBadMessage, err)
 	}
 	if e.Kind < EventProgress || e.Kind > EventFailed {
-		return Event{}, fmt.Errf(errBadMessage, fmt.Sprintf("event kind %d", e.Kind))
+		return Event{}, fmt.Errf(errBadMessage, fmt.Sprintf("event kind %d", uint8(e.Kind)))
 	}
 	return e, nil
 }

@@ -69,7 +69,7 @@ func (c *core) handle(ctx *context.Context, r Request) (*Event, error) {
 	case RequestDecline:
 		reply, err = c.agent.Decline(ctx, r.SessionID)
 	default:
-		return nil, fmt.Errf(errBadMessage, fmt.Sprintf("request kind %d", r.Kind))
+		return nil, fmt.Errf(errBadMessage, fmt.Sprintf("request kind %d", uint8(r.Kind)))
 	}
 	if err != nil {
 		return nil, err
