@@ -17,7 +17,7 @@ require (
 	webtyp.com/llm v0.2.7
 	webtyp.com/model v0.3.2
 	webtyp.com/nn v0.5.0
-	webtyp.com/opfs v0.1.3
+	webtyp.com/opfs v0.1.6
 	webtyp.com/qwen v0.4.11
 	webtyp.com/time v0.6.10
 	webtyp.com/weights v0.4.1
