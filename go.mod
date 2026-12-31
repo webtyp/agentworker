@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/agent v1.1.54
-	webtyp.com/artifacts v0.1.28
+	webtyp.com/artifacts v0.1.29
 	webtyp.com/context v0.0.25
 	webtyp.com/decoder v0.6.1
 	webtyp.com/device v0.1.9
@@ -28,7 +28,7 @@ require (
 	webtyp.com/await v0.1.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/escape v0.1.0 // indirect
+	webtyp.com/escape v0.1.2 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/lang v0.1.31 // indirect
 	webtyp.com/mcp v0.3.64 // indirect
