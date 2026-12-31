@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/agent v1.1.54
-	webtyp.com/artifacts v0.1.29
+	webtyp.com/artifacts v0.1.30
 	webtyp.com/context v0.0.25
 	webtyp.com/decoder v0.6.2
 	webtyp.com/device v0.1.9
